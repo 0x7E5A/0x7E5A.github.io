@@ -145,20 +145,6 @@ body {
   font-size: 14px;
 }
 
-.email-link {
-  color: var(--accent);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  opacity: 0.9;
-  transition: var(--transition);
-}
-
-.email-link:hover {
-  opacity: 1;
-  text-decoration: underline;
-}
-
 .links-grid {
   display: grid;
   grid-template-columns: 1fr;
